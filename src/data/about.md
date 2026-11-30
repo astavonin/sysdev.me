@@ -12,6 +12,10 @@ When I'm not at my keyboard, I love traveling, capturing beautiful [nature shots
 
 [Высокопроизводительный Go. Руководство по оптимизации](https://bhv.ru/product/vysokoproizvoditelnyj-go-rukovodstvo-po-optimizatsii/) — БХВ, 2026, 256 pages, ISBN 978-601-12-9654-0. It's the Russian translation of my [Go Optimization Guide](https://github.com/astavonin/go-optimization-guide) (1.2k stars on GitHub), which stays free and open in English at [goperf.dev](https://goperf.dev): memory and the heap/stack split, goroutine scheduling, data structure choice, atomics and profiling, built around one gRPC/TLS/HTTP-2 service taken through rising load.
 
+## Glass-to-Glass
+
+[Glass-to-Glass Video Pipelines](https://gtog.dev) — a camera lens at one end, a display at the other, and what every stage in between actually costs on cheap ARM hardware. Measured capture, encode, vendor ISP/VPU/NPU behaviour and hardware CI on a Raspberry Pi 5 and an Orange Pi 6 Plus, with the date, kernel and command recorded behind every number, and corrections left visible where an earlier page turned out to be wrong. The guide's source is on [GitHub](https://github.com/astavonin/glass-to-glass); the C++23 and Bazel implementation it discusses lives in [pi-cam-capture](https://github.com/astavonin/pi-cam-capture).
+
 ## Talks and Articles
 
 - [Architecture: What It Is and How to Approach It.](https://docs.google.com/presentation/d/18Uj8dVxu3e-0ELZy6LqvNENcLzdy_MhLfHJiAdLxW0g/edit) DevFest 2025.
