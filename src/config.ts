@@ -50,6 +50,8 @@ export function getPersonalInfo(lang: Language) {
     legalName: settings.author.legalName,
     role: translate(lang, "author.role"),
     github: settings.author.github,
+    profiles: settings.author.profiles,
+    knowsAbout: settings.author.knowsAbout,
     socialLinks: settings.socialLinks.map(({ name, label, icon, url }) => ({
       name: label ? translate(lang, label as TranslationKey) : name,
       icon,

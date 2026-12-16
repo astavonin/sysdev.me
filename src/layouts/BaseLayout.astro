@@ -77,7 +77,9 @@ const graph: Record<string, unknown>[] = [
     jobTitle: personalInfo.role,
     url: absolute(localizePath(lang, "/about/")),
     image: avatarImage,
-    sameAs: [personalInfo.github],
+    description: t("meta.aboutDescription"),
+    knowsAbout: personalInfo.knowsAbout,
+    sameAs: [personalInfo.github, ...personalInfo.profiles],
   },
   {
     "@type": "WebSite",

@@ -5,6 +5,9 @@
     "favicon": "/favicon.ico",
     "keywords": {
       "en": [
+        "edge AI",
+        "LLM",
+        "distributed systems",
         "C++",
         "Bazel",
         "Rust",
@@ -22,7 +25,15 @@
     },
     "handle": "astavonin",
     "github": "https://github.com/astavonin",
-    "legalName": "Alexander Stavonin"
+    "legalName": "Alexander Stavonin",
+    "profiles": ["https://www.linkedin.com/in/astavonin/", "https://gtog.dev/"],
+    "knowsAbout": [
+      "Edge AI",
+      "Large language models",
+      "Embedded Linux",
+      "Distributed systems",
+      "Real-time video"
+    ]
   },
   "navigation": [
     {

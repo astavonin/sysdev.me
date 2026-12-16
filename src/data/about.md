@@ -1,6 +1,8 @@
-Hey there! I'm a Software Engineer who's spent decades diving deep into software architecture, distributed computing, security, and automotive systems. I love tackling complex problems, designing scalable systems, and making sure things don't just work—but work really well.
+Hey there! I'm Alexander, a principal engineer working on edge AI, video streaming, and distributed systems, with about 20 years behind me, most recently at Motional and Cartrack.
 
 I enjoy working on challenging architectures, mentoring talented teams, and bringing people together across teams to build great things—smoothly and efficiently. While C++, Go, and Python are my primary working languages, I was lucky enough to get some production experience with Elixir—and honestly, it was a blast! There's something about its elegant approach to functional programming and distributed systems that really resonates with me.
+
+Right now most of my evenings go into putting LLMs and vision models on cheap boards with an NPU, and seeing how far that goes before the thermals or the vendor SDK give up. The long-term toy is a drone flown by an on-board LLM from live telemetry, with no cloud in the loop.
 
 Outside of work, I'm a dedicated Vim enthusiast. My [Vim configuration](https://github.com/astavonin/configs/blob/master/nvim/init.vim) has been a labor of love for over a decade, constantly evolving to make my workflow as efficient and seamless as possible.
 
@@ -14,7 +16,7 @@ When I'm not at my keyboard, I love traveling, capturing beautiful [nature shots
 
 ## Glass-to-Glass
 
-[Glass-to-Glass Video Pipelines](https://gtog.dev) — a camera lens at one end, a display at the other, and what every stage in between actually costs on cheap ARM hardware. Measured capture, encode, vendor ISP/VPU/NPU behaviour and hardware CI on a Raspberry Pi 5 and an Orange Pi 6 Plus, with the date, kernel and command recorded behind every number, and corrections left visible where an earlier page turned out to be wrong. The guide's source is on [GitHub](https://github.com/astavonin/glass-to-glass); the C++23 and Bazel implementation it discusses lives in [pi-cam-capture](https://github.com/astavonin/pi-cam-capture).
+[Glass-to-Glass Video Pipelines](https://gtog.dev) — a camera lens at one end, a display at the other, and what every stage in between actually costs on cheap ARM hardware. Measured capture, encode, vendor ISP/VPU/NPU behaviour and hardware CI on a Raspberry Pi 5 and an Orange Pi 6 Plus, with the date, kernel and command recorded behind every number, and corrections left visible where an earlier page turned out to be wrong. Next up is edge AI on the NPU: vision models and small LLMs running on the board itself. The guide's source is on [GitHub](https://github.com/astavonin/glass-to-glass); the C++23 and Bazel implementation it discusses lives in [pi-cam-capture](https://github.com/astavonin/pi-cam-capture).
 
 ## Talks and Articles
 
