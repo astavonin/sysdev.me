@@ -3,9 +3,8 @@
 set -euo pipefail
 
 # === Configuration ===
-SSH_USER="sysdevme"
-SSH_HOST="sysdev.me"
-SSH_KEY="$HOME/.ssh/id_rsa_sysdev"
+# Host alias from ~/.ssh/config: user, key and the 1Password agent live there.
+SSH_HOST="sysdev"
 REMOTE_DIR="public_html"
 
 # --dry-run lists what would change, including deletions, and transfers nothing.
@@ -39,9 +38,9 @@ node scripts/assert-publishable.mjs dist tests/fixtures/historical-urls.txt
 # What this cannot restore: a file that was only ever on the server and never
 # in a commit. Run the preview first if you are unsure what is up there:
 #   ./publish.sh --dry-run
-echo "🚀 Deploying to $SSH_USER@$SSH_HOST:$REMOTE_DIR..."
-rsync -avz --delete $DRY_RUN -e "ssh -i $SSH_KEY" \
-  ./dist/ "$SSH_USER@$SSH_HOST:$REMOTE_DIR/"
+echo "🚀 Deploying to $SSH_HOST:$REMOTE_DIR..."
+rsync -avz --delete $DRY_RUN \
+  ./dist/ "$SSH_HOST:$REMOTE_DIR/"
 
 if [ -n "$DRY_RUN" ]; then
   echo "✅ Dry run complete; nothing changed."
